@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P2 OPC 作业大厅</title>
+    <link rel="stylesheet" href="./pages.css" />
+  </head>
+  <body class="page-shell">
+    <header class="page-topbar">
+      <a class="brand" href="./index.html"><span>P2</span><b>OPC 作业大厅</b></a>
+      <nav class="page-nav" aria-label="页面导航">
+        <a class="active" href="./index.html">作业大厅</a>
+        <a href="./workbench.html?opc=zhangsan">开发工作台</a>
+        <a href="./review.html">验收中心</a>
+      </nav>
+    </header>
+
+    <main class="lobby-page">
+      <section class="lobby-hero">
+        <div>
+          <p class="eyebrow">LIVE OPC FLOOR</p>
+          <h1>每个工位都是一个正在执行任务的 OPC</h1>
+          <p class="hero-copy">老板先进大厅看整体运行状态；点进任意 OPC，再进入他的开发任务、AI 会话、终端和验收记录。</p>
+        </div>
+        <div class="hero-metrics">
+          <div><span>活跃 OPC</span><b>238</b></div>
+          <div><span>进行中项目</span><b>42</b></div>
+          <div><span>本月输送</span><b>31</b></div>
+        </div>
+      </section>
+
+      <section class="floor-board">
+        <div class="floor-title">
+          <span>P2 现场</span>
+          <strong>点击工位进入对应 OPC 工作台</strong>
+        </div>
+        <div class="station-grid" id="stationGrid"></div>
+      </section>
+    </main>
+
+    <script src="./pages.js"></script>
+  </body>
+</html>

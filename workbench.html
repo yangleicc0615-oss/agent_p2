@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P2 OPC 开发工作台</title>
+    <link rel="stylesheet" href="./pages.css" />
+  </head>
+  <body class="page-shell workbench-body">
+    <header class="page-topbar">
+      <a class="brand" href="./index.html"><span>P2</span><b id="workerName">OPC 工作台</b></a>
+      <nav class="page-nav" aria-label="页面导航">
+        <a href="./index.html">作业大厅</a>
+        <a class="active" href="./workbench.html?opc=zhangsan">开发工作台</a>
+        <a href="./review.html">验收中心</a>
+      </nav>
+      <div class="top-actions">
+        <button id="runTask">运行</button>
+        <button id="runTests">测试</button>
+        <a class="primary-link" href="./review.html">申请验收</a>
+      </div>
+    </header>
+
+    <main class="workbench-layout">
+      <aside class="file-panel">
+        <div class="panel-title">
+          <span>PROJECT</span>
+          <strong id="projectName">resume-parser-opc</strong>
+        </div>
+        <div class="file-list" id="fileList"></div>
+      </aside>
+
+      <section class="dev-panel">
+        <div class="task-strip">
+          <div>
+            <span>当前任务</span>
+            <strong id="taskName">实现简历字段抽取器</strong>
+          </div>
+          <div class="task-progress">
+            <b id="passRate">74%</b>
+            <i><em id="passBar"></em></i>
+          </div>
+        </div>
+
+        <nav class="file-tabs" id="fileTabs"></nav>
+
+        <section class="editor-terminal">
+          <div class="editor-box">
+            <div class="editor-head">
+              <span id="activeFile">src/parser.py</span>
+              <b id="fileLang">Python</b>
+            </div>
+            <div class="code-wrap">
+              <div class="line-numbers" id="lineNumbers"></div>
+              <textarea id="codeEditor" spellcheck="false" aria-label="代码编辑器"></textarea>
+            </div>
+          </div>
+
+          <div class="terminal-box">
+            <div class="terminal-tabs">
+              <button class="active" data-terminal="terminal">TERMINAL</button>
+              <button data-terminal="tests">TESTS</button>
+              <button data-terminal="preview">JSON</button>
+            </div>
+            <pre class="terminal-view active" id="terminalView">p2@opc:~/resume-parser-opc$ 等待运行...</pre>
+            <div class="terminal-view test-view" id="testView"></div>
+            <pre class="terminal-view" id="jsonView"></pre>
+          </div>
+        </section>
+      </section>
+
+      <aside class="agent-panel">
+        <div class="agent-head">
+          <div>
+            <span>AI PAIR PROGRAMMER</span>
+            <strong>Agent 会话</strong>
+          </div>
+          <b><i id="costValue">1280</i> pts</b>
+        </div>
+        <div class="agent-tabs">
+          <button class="active" data-agent="@CodeGenAgent">@CodeGen</button>
+          <button data-agent="@ReviewAgent">@Review</button>
+          <button data-agent="@TestAgent">@Test</button>
+        </div>
+        <div class="chat-stream" id="chatStream"></div>
+        <form class="agent-compose" id="agentForm">
+          <textarea id="agentPrompt" rows="3">帮我补全字段抽取逻辑，并给出测试建议</textarea>
+          <button type="submit">发送</button>
+        </form>
+        <div class="mini-acceptance">
+          <span>验收预估</span>
+          <b id="miniRate">74%</b>
+          <i><em id="miniBar"></em></i>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./pages.js"></script>
+  </body>
+</html>

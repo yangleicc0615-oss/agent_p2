@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P2 验收中心</title>
+    <link rel="stylesheet" href="./pages.css" />
+  </head>
+  <body class="page-shell">
+    <header class="page-topbar">
+      <a class="brand" href="./index.html"><span>P2</span><b>验收中心</b></a>
+      <nav class="page-nav" aria-label="页面导航">
+        <a href="./index.html">作业大厅</a>
+        <a href="./workbench.html?opc=zhangsan">开发工作台</a>
+        <a class="active" href="./review.html">验收中心</a>
+      </nav>
+    </header>
+
+    <main class="review-page">
+      <section class="review-card primary-review">
+        <span>AUTO ACCEPTANCE</span>
+        <h1>简历解析器验收预估</h1>
+        <div class="review-score">87%</div>
+        <p>系统已完成 Schema、测试样例、成本效率和 Agent 调用记录扫描，等待高级 AI 或真人复核。</p>
+      </section>
+
+      <section class="review-grid">
+        <div class="review-card"><span>Schema</span><b>PASS</b><p>核心字段完整，类型一致。</p></div>
+        <div class="review-card"><span>测试</span><b>32 / 40</b><p>边界样例仍需补齐。</p></div>
+        <div class="review-card"><span>成本</span><b>1,860 pts</b><p>低于本任务预算线。</p></div>
+        <div class="review-card warning"><span>风险</span><b>latest_role</b><p>最近岗位抽取仍不稳定。</p></div>
+      </section>
+    </main>
+  </body>
+</html>
